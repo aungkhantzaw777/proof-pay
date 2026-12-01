@@ -15,9 +15,9 @@
     "email:export": "bun run --filter emails export"
   },
   "dependencies": {
-    "@wizardconnect/core": "^0.2.5",
-    "@wizardconnect/dapp": "^0.2.2",
-    "@wizardconnect/react": "^0.2.3"
+    "@wizardconnect/core": "^0.2.11",
+    "@wizardconnect/dapp": "^0.2.8",
+    "@wizardconnect/react": "^0.2.7"
   },
   "patchedDependencies": {
     "@wizardconnect/react@0.2.3": "patches/@wizardconnect%2Freact@0.2.3.patch",
